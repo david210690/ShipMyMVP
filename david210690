@@ -1,0 +1,48 @@
+<h1 align="center">🚀 Kumar — Rapid SaaS MVPs (Lovable + Supabase)</h1>
+
+<p align="center">
+I build SaaS products that ship in days, not months · Next.js (Lovable) · Supabase · Stripe · n8n · AI-native
+</p>
+
+<p align="center">
+<a href="#case-studies">Case Studies</a> •
+<a href="#tech">Tech</a> •
+<a href="#prompt-systems">Prompt Systems</a> •
+<a href="#contact">Contact</a>
+</p>
+
+---
+
+## Case Studies
+- **Corporate Retreat Booking MVP** — Auth, role-based access, bookings, PDF quotes.  
+- **Lead Distribution Engine** — Ingest → validate → score → route → audit.  
+- **AI Form → PDF Generator** — Dynamic forms to polished PDFs, email delivery.  
+
+👉 Live demos + code in pinned repos below.
+
+---
+
+## Tech
+**Frontend**: Next.js (Lovable), Tailwind  
+**Backend**: Supabase (Postgres, RLS, Edge Functions)  
+**Ops**: Vercel, n8n, Resend, Stripe  
+
+---
+
+## Prompt Systems
+I design *prompted systems*: reusable instruction patterns, schema-constrained outputs, and evaluations that make AI features reliable.  
+
+- Prompt libraries with JSON/YAML templates  
+- Self-consistency + rubric-based evaluations  
+- Role → Task → Format → Constraints → Examples → Tests  
+
+---
+
+## Contact
+- 🟦 [LinkedIn](https://www.linkedin.com/in/kumar-d-5abb6731/)  
+- 🟩 [Upwork](https://www.upwork.com/freelancers/kumardavid)  
+- ✉️ Email: k.davidimba@gmail.com  
+
+---
+
+💡 *Founder-friendly builder. I turn specs into shipped MVPs fast with Lovable + Supabase.*  
